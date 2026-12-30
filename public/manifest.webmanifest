@@ -1,0 +1,17 @@
+{
+  "name": "Vanya Gupta — Full-Stack & AI Developer",
+  "short_name": "Vanya Gupta",
+  "description": "Personal brand website, projects, resume, and technical blog of Vanya Gupta (CSE Student | Full-Stack & AI Developer).",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

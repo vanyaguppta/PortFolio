@@ -1,0 +1,52 @@
+You are a Senior Software Engineer
+Your task is to build an Web Application
+Tech Stack:
+FE: HTML, Tailwind CSS
+BE: NodeJS, SQLite
+
+Brand Name: Vanya Gupta(Create LOGO Accordingly)
+Brand Type: Personal Brand Website
+
+IMPORTANT
+Deployable on Render
+
+Actors: 
+1. User (Name, Email, Contact, Address,Password(SHA1-Secure HAsh Algo 1 for saving in database))
+Login (Email and Password) / OAuth 2.0
+
+2. Admin(Default Creds: admin@gmail.com/admin@123)
+
+Personal Brand Website: 
+1. Navbar: Sticky top navigation with my name on the left and smooth-scroll links to Projects, Skills, Experience, About, and Contact on the right, plus a light/dark mode toggle.
+2. Hero Section:
+	• Name placeholder: Vanya Gupta 
+	• Title: Computer Science & Engineering Student | Full-Stack & AI Developer
+	• Short 1-line hook: "Building practical web applications, cloud-backed tools, and machine learning solutions."
+	• Two primary CTA buttons: View Projects (scrolls to Projects) and Download Resume (links to #resume).
+	• Social icon links for GitHub, LinkedIn, LeetCode, and Email.
+3. Featured Projects (Grid of 3–4 Cards):
+	• Each card must include a project thumbnail/preview area, title, 2-sentence problem-and-solution summary, tech stack pills (e.g., Python, Flask, React, PostgreSQL, AWS), a Live Demo button, and a GitHub Repo button.
+	• Use realistic CSE student project placeholders (e.g., an AI/ML project, a full-stack web app, and a hackathon build).
+4. Technical Skills (Categorized Grid, NO percentage bars):
+	• Languages: Python, C++, Java, JavaScript, SQL
+	• Frameworks & Web: Flask, FastAPI, React, HTML/CSS, REST APIs
+	• Cloud, Databases & Tools: Git, GitHub, AWS, Linux, PostgreSQL, MongoDB
+	• Core CS: Data Structures & Algorithms, OOP, DBMS, Operating Systems
+5. Experience, Hackathons & Achievements (Clean Vertical Timeline):
+	• Include entries for Hackathon builds (e.g., Smart India Hackathon), technical internships/training, and competitive programming or cloud certifications.
+6. About Me:
+	• A concise 3–4 line bio covering my B.Tech/B.E. in CSE, core technical interests, and current availability for software engineering internships and collaborative projects.
+7. Contact & Footer:
+	• Simple contact section with a direct mailto: link, a clean contact form (Name, Email, Message), and a minimal footer repeating GitHub, LinkedIn, and copyright.
+
+
+MOST IMPORTANT PART
+SEO - 
+1. Add Meta Title, Meta Desc and Meta Keywords as per Popular Keywords relevant to this brand
+2. Create at least 5 BLOGS to gain maximum traffic.
+3. Make sure website follows all the Google & Bing SEO Rules
+4. Create sitemap.xml,robot.txt(allow all bots)
+5. Terms and Condition, Privacy Ploicy, Cookie Policy, GDPR Compliance, Cookie Policy Acceptance
+
+UI/UX
+Use Best UI/UX with advanced animations relveant to the brand.

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#09090b"/>
+      <stop offset="55%" stop-color="#111127"/>
+      <stop offset="100%" stop-color="#0c1d36"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="80%" cy="25%" r="55%">
+      <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="badge" x1="0" y1="0" x2="96" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4338ca"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bgGrad)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <g transform="translate(88, 120)">
+    <rect width="88" height="88" rx="22" fill="url(#badge)"/>
+    <path d="M22 29L36.5 60L51 29" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M66 36C63.6 31.8 59.3 29.8 54.6 30.5C48.3 31.4 44.5 37.1 45 44.5C45.5 52.3 50.4 58.3 57.9 58.3C63.1 58.3 66.8 55.6 67.6 51V45.4H57.6" stroke="#E0E7FF" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="68" cy="24" r="4.5" fill="#34D399"/>
+  </g>
+  <text x="88" y="295" font-family="Space Grotesk, system-ui, sans-serif" font-size="76" font-weight="700" fill="#F8FAFC">Vanya Gupta</text>
+  <text x="88" y="360" font-family="Inter, system-ui, sans-serif" font-size="30" font-weight="500" fill="#A5B4FC">CSE Student  |  Full-Stack &amp; AI Developer</text>
+  <text x="88" y="422" font-family="Inter, system-ui, sans-serif" font-size="24" fill="#CBD5E1">Building practical web applications, cloud-backed tools, and ML solutions.</text>
+  <rect x="88" y="482" width="146" height="44" rx="22" fill="#1e1b4b" stroke="#6366f1" stroke-width="1.5"/>
+  <text x="161" y="511" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="18" fill="#C7D2FE">Python &amp; AI</text>
+  <rect x="252" y="482" width="146" height="44" rx="22" fill="#1e1b4b" stroke="#6366f1" stroke-width="1.5"/>
+  <text x="325" y="511" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="18" fill="#C7D2FE">Full-Stack</text>
+  <rect x="416" y="482" width="136" height="44" rx="22" fill="#0c2b3e" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="484" y="511" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="18" fill="#BAE6FD">Cloud/AWS</text>
+  <text x="1112" y="566" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="18" fill="#64748B">CS24058 • Portfolio &amp; Tech Blog</text>
+</svg>
